@@ -1,0 +1,2 @@
+ - https://github.com/hemanth/functional-programming-jargon#arity
+ - https://github.com/lucasviola/awesome-functional-programming

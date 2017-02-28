@@ -1,6 +1,6 @@
 This wiki page is meant to be used as a place to collect information and links to reference material related to JavaScript development.
 
-# JavaScript
+# General JS Topics
 
 ### Error Handling
  - https://www.sitepoint.com/proper-error-handling-javascript/

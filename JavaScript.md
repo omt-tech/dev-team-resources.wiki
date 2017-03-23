@@ -32,6 +32,9 @@ This wiki page is meant to be used as a place to collect information and links t
 ### Context
  - https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076#.qumjd9s6w
 
+### Performance
+ - More efficient React views with windowing - https://bvaughn.github.io/forward-js-2017/
+   - Great slide deck on more efficient React views with windowing
 
 # Redux
 

@@ -22,6 +22,9 @@ This wiki page is meant to be used as a place to collect information and links t
 
 # React
 
+### React Knowledge Compilations
+ - https://vasanthk.gitbooks.io/react-bits/
+
 ### Lifecycles
  - https://engineering.musefind.com/react-lifecycle-methods-how-and-when-to-use-them-2111a1b692b1
 

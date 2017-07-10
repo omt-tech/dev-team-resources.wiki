@@ -62,5 +62,6 @@ This wiki page is meant to be used as a place to collect information and links t
  - Introduction into lenses - https://medium.com/javascript-inside/an-introduction-into-lenses-in-javascript-e494948d1ea5
 
 ### Advanced (algebraic types)
+ - Great intro to ADT in JS - https://james-forbes.com/?/posts/the-perfect-api
  - (bible status) https://drboolean.gitbooks.io/mostly-adequate-guide/
  - https://hackernoon.com/from-callback-to-future-functor-monad-6c86d9c16cb5

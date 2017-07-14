@@ -42,6 +42,10 @@ This wiki page is meant to be used as a place to collect information and links t
  - More efficient React views with windowing - https://bvaughn.github.io/forward-js-2017/
    - Great slide deck on more efficient React views with windowing
 
+### Testing
+ - How to test React and Redux with Redux-saga and ReactDnD (whew!) - https://medium.freecodecamp.org/testing-react-and-redux-with-redux-saga-and-reactdnd-whew-dedebcbd78dd
+   - Great examples of pragmatic testing a React + Redux + Redux-Saga app!
+
 # Redux
 
 ### redux helpers

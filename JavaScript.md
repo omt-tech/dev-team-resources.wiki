@@ -27,6 +27,8 @@ This wiki page is meant to be used as a place to collect information and links t
 
 ### Lifecycles
  - https://engineering.musefind.com/react-lifecycle-methods-how-and-when-to-use-them-2111a1b692b1
+ - https://reactarmory.com/guides/lifecycle-simulators
+   - _This has a very cool lifecycle diagram that you can interact with to see how react's lifecycles are triggered._
 
 ### Syntax
  - http://egorsmirnov.me/2015/06/14/react-and-es6-part2.html
